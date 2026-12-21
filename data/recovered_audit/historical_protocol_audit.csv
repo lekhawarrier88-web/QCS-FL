@@ -1,0 +1,721 @@
+scenario,dataset,stage,method,tag,seed,rounds,clients,best,torch,epochs,beta,smoothing,p_mu,noise
+Clean,pathmnist,main,FedAvg,fedavg,0,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg,fedavg,1,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg,fedavg,2,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg,fedavg,3,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg,fedavg,4,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedProx (tuned),fedprox_mu0.001,0,20,100,20,2.11.0+cu128,1,0.5,0.0,0.001,0.0
+Clean,pathmnist,main,FedProx (tuned),fedprox_mu0.001,1,20,100,20,2.11.0+cu128,1,0.5,0.0,0.001,0.0
+Clean,pathmnist,main,FedProx (tuned),fedprox_mu0.001,2,20,100,20,2.11.0+cu128,1,0.5,0.0,0.001,0.0
+Clean,pathmnist,main,FedProx (tuned),fedprox_mu0.001,3,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.0
+Clean,pathmnist,main,FedProx (tuned),fedprox_mu0.001,4,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.0
+Clean,pathmnist,main,FedNova,fednova,0,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedNova,fednova,1,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedNova,fednova,2,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedNova,fednova,3,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedNova,fednova,4,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,SCAFFOLD,scaffold,0,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,SCAFFOLD,scaffold,1,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,SCAFFOLD,scaffold,2,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,SCAFFOLD,scaffold,3,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,SCAFFOLD,scaffold,4,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg + server FT,fedavg_ft,0,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg + server FT,fedavg_ft,1,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg + server FT,fedavg_ft,2,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg + server FT,fedavg_ft,3,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FedAvg + server FT,fedavg_ft,4,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FLTrust,fltrust,0,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FLTrust,fltrust,1,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FLTrust,fltrust,2,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FLTrust,fltrust,3,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,FLTrust,fltrust,4,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Trimmed mean,trimmed_mean,0,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Trimmed mean,trimmed_mean,1,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Trimmed mean,trimmed_mean,2,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Trimmed mean,trimmed_mean,3,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Trimmed mean,trimmed_mean,4,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Random selection,qcs_fl__random_select,0,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Random selection,qcs_fl__random_select,1,20,100,19,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Random selection,qcs_fl__random_select,2,20,100,19,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Random selection,qcs_fl__random_select,3,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,Random selection,qcs_fl__random_select,4,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,QCS-FL,qcs_rev_b,0,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,QCS-FL,qcs_rev_b,1,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,QCS-FL,qcs_rev_b,2,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,QCS-FL,qcs_rev_b,3,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,main,QCS-FL,qcs_rev_b,4,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FedAvg,fedavg,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FedAvg,fedavg,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FedAvg,fedavg,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FedAvg,fedavg,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FedAvg,fedavg,14,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FLTrust,fltrust,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FLTrust,fltrust,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,FLTrust,fltrust,14,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,QCS-FL,qcs_rev_b,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,QCS-FL,qcs_rev_b,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,QCS-FL,qcs_rev_b,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,QCS-FL,qcs_rev_b,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,pathmnist,replication,QCS-FL,qcs_rev_b,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.0
+Clean,bloodmnist,main,FedAvg,fedavg,0,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg,fedavg,1,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg,fedavg,2,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg,fedavg,3,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg,fedavg,4,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedProx (tuned),fedprox_mu0.001,0,20,100,20,2.11.0+cu128,3,1.0,0.1,0.001,0.0
+Clean,bloodmnist,main,FedProx (tuned),fedprox_mu0.001,1,20,100,20,2.11.0+cu128,3,1.0,0.1,0.001,0.0
+Clean,bloodmnist,main,FedProx (tuned),fedprox_mu0.001,2,20,100,20,2.11.0+cu128,3,1.0,0.1,0.001,0.0
+Clean,bloodmnist,main,FedProx (tuned),fedprox_mu0.001,3,20,100,19,2.11.0+cu130,3,1.0,0.1,0.001,0.0
+Clean,bloodmnist,main,FedProx (tuned),fedprox_mu0.001,4,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.0
+Clean,bloodmnist,main,FedNova,fednova,0,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedNova,fednova,1,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedNova,fednova,2,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedNova,fednova,3,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedNova,fednova,4,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,SCAFFOLD,scaffold,0,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,SCAFFOLD,scaffold,1,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,SCAFFOLD,scaffold,2,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,SCAFFOLD,scaffold,3,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,SCAFFOLD,scaffold,4,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg + server FT,fedavg_ft,0,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg + server FT,fedavg_ft,1,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg + server FT,fedavg_ft,2,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg + server FT,fedavg_ft,3,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FedAvg + server FT,fedavg_ft,4,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FLTrust,fltrust,0,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FLTrust,fltrust,1,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FLTrust,fltrust,2,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FLTrust,fltrust,3,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,FLTrust,fltrust,4,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Trimmed mean,trimmed_mean,0,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Trimmed mean,trimmed_mean,1,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Trimmed mean,trimmed_mean,2,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Trimmed mean,trimmed_mean,3,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Trimmed mean,trimmed_mean,4,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Random selection,qcs_fl__random_select,0,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Random selection,qcs_fl__random_select,1,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Random selection,qcs_fl__random_select,2,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Random selection,qcs_fl__random_select,3,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,Random selection,qcs_fl__random_select,4,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,QCS-FL,qcs_rev_b,0,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,QCS-FL,qcs_rev_b,1,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,QCS-FL,qcs_rev_b,2,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,QCS-FL,qcs_rev_b,3,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,main,QCS-FL,qcs_rev_b,4,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FedAvg,fedavg,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FedAvg,fedavg,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FedAvg,fedavg,12,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FedAvg,fedavg,13,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FedAvg,fedavg,14,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FLTrust,fltrust,12,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FLTrust,fltrust,13,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,FLTrust,fltrust,14,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,QCS-FL,qcs_rev_b,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,QCS-FL,qcs_rev_b,11,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,QCS-FL,qcs_rev_b,12,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,QCS-FL,qcs_rev_b,13,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,bloodmnist,replication,QCS-FL,qcs_rev_b,14,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg,fedavg,0,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg,fedavg,1,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg,fedavg,2,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg,fedavg,3,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg,fedavg,4,20,100,12,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedProx (tuned),fedprox,0,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedProx (tuned),fedprox,1,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedProx (tuned),fedprox,2,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedProx (tuned),fedprox,3,20,100,13,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedProx (tuned),fedprox,4,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedNova,fednova,0,20,100,14,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedNova,fednova,1,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedNova,fednova,2,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedNova,fednova,3,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedNova,fednova,4,20,100,13,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,SCAFFOLD,scaffold,0,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,SCAFFOLD,scaffold,1,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,SCAFFOLD,scaffold,2,20,100,11,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,SCAFFOLD,scaffold,3,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,SCAFFOLD,scaffold,4,20,100,9,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg + server FT,fedavg_ft,0,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg + server FT,fedavg_ft,1,20,100,8,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg + server FT,fedavg_ft,2,20,100,6,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg + server FT,fedavg_ft,3,20,100,4,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FedAvg + server FT,fedavg_ft,4,20,100,9,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FLTrust,fltrust,0,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FLTrust,fltrust,1,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FLTrust,fltrust,2,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FLTrust,fltrust,3,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,FLTrust,fltrust,4,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Trimmed mean,trimmed_mean,0,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Trimmed mean,trimmed_mean,1,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Trimmed mean,trimmed_mean,2,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Trimmed mean,trimmed_mean,3,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Trimmed mean,trimmed_mean,4,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Random selection,qcs_fl__random_select,0,20,100,10,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Random selection,qcs_fl__random_select,1,20,100,14,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Random selection,qcs_fl__random_select,2,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Random selection,qcs_fl__random_select,3,20,100,13,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,Random selection,qcs_fl__random_select,4,20,100,12,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,QCS-FL,qcs_rev_b,0,20,100,12,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,QCS-FL,qcs_rev_b,1,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,QCS-FL,qcs_rev_b,2,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,QCS-FL,qcs_rev_b,3,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,main,QCS-FL,qcs_rev_b,4,20,100,7,2.11.0+cu128,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FedAvg,fedavg,10,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FedAvg,fedavg,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FedAvg,fedavg,12,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FedAvg,fedavg,13,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FedAvg,fedavg,14,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FLTrust,fltrust,10,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FLTrust,fltrust,11,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FLTrust,fltrust,12,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FLTrust,fltrust,13,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,FLTrust,fltrust,14,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,QCS-FL,qcs_rev_b,10,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,QCS-FL,qcs_rev_b,11,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,QCS-FL,qcs_rev_b,12,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,QCS-FL,qcs_rev_b,13,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+Clean,organamnist,replication,QCS-FL,qcs_rev_b,14,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.0
+"1 client, 50% noise",pathmnist,main,FedAvg,fedavg,5,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg,fedavg,6,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg,fedavg,7,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg,fedavg,8,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg,fedavg,9,20,100,18,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"1 client, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"1 client, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"1 client, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"1 client, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,19,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"1 client, 50% noise",pathmnist,main,FedNova,fednova,5,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedNova,fednova,6,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedNova,fednova,7,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedNova,fednova,8,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedNova,fednova,9,20,100,19,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,SCAFFOLD,scaffold,5,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,SCAFFOLD,scaffold,6,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,SCAFFOLD,scaffold,7,20,100,19,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,SCAFFOLD,scaffold,8,20,100,17,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,SCAFFOLD,scaffold,9,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,5,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,6,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,7,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,8,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FLTrust,fltrust,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FLTrust,fltrust,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FLTrust,fltrust,7,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FLTrust,fltrust,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,FLTrust,fltrust,9,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,5,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,6,20,100,19,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,7,20,100,17,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,8,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,9,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,5,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,6,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,7,20,100,19,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,8,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,9,20,100,20,2.11.0+cu128,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FedAvg,fedavg,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FedAvg,fedavg,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FedAvg,fedavg,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FedAvg,fedavg,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FedAvg,fedavg,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FLTrust,fltrust,12,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FLTrust,fltrust,13,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,FLTrust,fltrust,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,13,20,100,16,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg,fedavg,5,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg,fedavg,6,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg,fedavg,7,20,100,16,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg,fedavg,8,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg,fedavg,9,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,18,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,15,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",bloodmnist,main,FedNova,fednova,5,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedNova,fednova,6,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedNova,fednova,7,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedNova,fednova,8,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedNova,fednova,9,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,5,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,6,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,7,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,8,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,9,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,5,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,8,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,9,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FLTrust,fltrust,5,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FLTrust,fltrust,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FLTrust,fltrust,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FLTrust,fltrust,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,FLTrust,fltrust,9,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,9,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,5,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,6,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,7,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,8,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,9,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,5,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,6,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,7,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,8,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,9,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FedAvg,fedavg,10,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FedAvg,fedavg,11,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FedAvg,fedavg,12,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FedAvg,fedavg,13,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FedAvg,fedavg,14,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FLTrust,fltrust,12,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FLTrust,fltrust,13,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,FLTrust,fltrust,14,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,10,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,12,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,13,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,14,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg,fedavg,5,20,100,12,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg,fedavg,6,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg,fedavg,7,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg,fedavg,8,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg,fedavg,9,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,15,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,13,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"1 client, 50% noise",organamnist,main,FedNova,fednova,5,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedNova,fednova,6,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedNova,fednova,7,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedNova,fednova,8,20,100,19,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedNova,fednova,9,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,SCAFFOLD,scaffold,5,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,SCAFFOLD,scaffold,6,20,100,12,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,SCAFFOLD,scaffold,7,20,100,12,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,SCAFFOLD,scaffold,8,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,SCAFFOLD,scaffold,9,20,100,8,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,5,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,6,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,7,20,100,10,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,8,20,100,10,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,9,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FLTrust,fltrust,5,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FLTrust,fltrust,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FLTrust,fltrust,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FLTrust,fltrust,8,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,FLTrust,fltrust,9,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,5,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,6,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,5,20,100,16,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,6,20,100,13,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,7,20,100,18,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,8,20,100,14,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,9,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,5,20,100,17,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,6,20,100,13,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,7,20,100,16,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,8,20,100,20,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,9,20,100,15,2.11.0+cu128,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FedAvg,fedavg,10,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FedAvg,fedavg,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FedAvg,fedavg,12,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FedAvg,fedavg,13,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FedAvg,fedavg,14,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FLTrust,fltrust,12,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FLTrust,fltrust,13,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,FLTrust,fltrust,14,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,11,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,12,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,13,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,14,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"1 client, 80% noise",pathmnist,main,FedAvg,fedavg,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg,fedavg,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg,fedavg,7,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg,fedavg,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg,fedavg,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.8
+"1 client, 80% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.8
+"1 client, 80% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.8
+"1 client, 80% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.8
+"1 client, 80% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.8
+"1 client, 80% noise",pathmnist,main,FedNova,fednova,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedNova,fednova,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedNova,fednova,7,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedNova,fednova,8,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedNova,fednova,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,SCAFFOLD,scaffold,5,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,SCAFFOLD,scaffold,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,SCAFFOLD,scaffold,7,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,SCAFFOLD,scaffold,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,SCAFFOLD,scaffold,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,5,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,6,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,7,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,8,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,9,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FLTrust,fltrust,5,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FLTrust,fltrust,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FLTrust,fltrust,7,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FLTrust,fltrust,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,FLTrust,fltrust,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Trimmed mean,trimmed_mean,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Trimmed mean,trimmed_mean,6,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Trimmed mean,trimmed_mean,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Trimmed mean,trimmed_mean,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Trimmed mean,trimmed_mean,9,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Random selection,qcs_fl__random_select,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Random selection,qcs_fl__random_select,6,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Random selection,qcs_fl__random_select,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Random selection,qcs_fl__random_select,8,20,100,14,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,Random selection,qcs_fl__random_select,9,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,QCS-FL,qcs_rev_b,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,QCS-FL,qcs_rev_b,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,QCS-FL,qcs_rev_b,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,QCS-FL,qcs_rev_b,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,main,QCS-FL,qcs_rev_b,9,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FedAvg,fedavg,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FedAvg,fedavg,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FedAvg,fedavg,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FedAvg,fedavg,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FedAvg,fedavg,14,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FLTrust,fltrust,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FLTrust,fltrust,13,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,FLTrust,fltrust,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,QCS-FL,qcs_rev_b,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,QCS-FL,qcs_rev_b,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,QCS-FL,qcs_rev_b,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,QCS-FL,qcs_rev_b,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",pathmnist,replication,QCS-FL,qcs_rev_b,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg,fedavg,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg,fedavg,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg,fedavg,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg,fedavg,8,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg,fedavg,9,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,19,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",bloodmnist,main,FedNova,fednova,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedNova,fednova,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedNova,fednova,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedNova,fednova,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedNova,fednova,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,SCAFFOLD,scaffold,5,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,SCAFFOLD,scaffold,6,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,SCAFFOLD,scaffold,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,SCAFFOLD,scaffold,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,SCAFFOLD,scaffold,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,5,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,8,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FLTrust,fltrust,5,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FLTrust,fltrust,6,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FLTrust,fltrust,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FLTrust,fltrust,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,FLTrust,fltrust,9,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Trimmed mean,trimmed_mean,5,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Trimmed mean,trimmed_mean,6,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Trimmed mean,trimmed_mean,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Trimmed mean,trimmed_mean,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Trimmed mean,trimmed_mean,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Random selection,qcs_fl__random_select,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Random selection,qcs_fl__random_select,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Random selection,qcs_fl__random_select,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Random selection,qcs_fl__random_select,8,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,Random selection,qcs_fl__random_select,9,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,QCS-FL,qcs_rev_b,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,QCS-FL,qcs_rev_b,6,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,QCS-FL,qcs_rev_b,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,QCS-FL,qcs_rev_b,8,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,main,QCS-FL,qcs_rev_b,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FedAvg,fedavg,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FedAvg,fedavg,11,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FedAvg,fedavg,12,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FedAvg,fedavg,13,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FedAvg,fedavg,14,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FLTrust,fltrust,12,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FLTrust,fltrust,13,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,FLTrust,fltrust,14,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,10,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,11,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,12,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,13,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,14,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg,fedavg,5,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg,fedavg,6,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg,fedavg,7,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg,fedavg,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg,fedavg,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,17,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,16,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,19,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.8
+"1 client, 80% noise",organamnist,main,FedNova,fednova,5,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedNova,fednova,6,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedNova,fednova,7,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedNova,fednova,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedNova,fednova,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,SCAFFOLD,scaffold,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,SCAFFOLD,scaffold,6,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,SCAFFOLD,scaffold,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,SCAFFOLD,scaffold,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,SCAFFOLD,scaffold,9,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg + server FT,fedavg_ft,5,20,100,7,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg + server FT,fedavg_ft,6,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg + server FT,fedavg_ft,7,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg + server FT,fedavg_ft,8,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FedAvg + server FT,fedavg_ft,9,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FLTrust,fltrust,5,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FLTrust,fltrust,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FLTrust,fltrust,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FLTrust,fltrust,8,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,FLTrust,fltrust,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Trimmed mean,trimmed_mean,5,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Trimmed mean,trimmed_mean,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Trimmed mean,trimmed_mean,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Trimmed mean,trimmed_mean,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Trimmed mean,trimmed_mean,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Random selection,qcs_fl__random_select,5,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Random selection,qcs_fl__random_select,6,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Random selection,qcs_fl__random_select,7,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Random selection,qcs_fl__random_select,8,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,Random selection,qcs_fl__random_select,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,QCS-FL,qcs_rev_b,5,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,QCS-FL,qcs_rev_b,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,QCS-FL,qcs_rev_b,7,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,QCS-FL,qcs_rev_b,8,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,main,QCS-FL,qcs_rev_b,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FedAvg,fedavg,10,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FedAvg,fedavg,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FedAvg,fedavg,12,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FedAvg,fedavg,13,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FedAvg,fedavg,14,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FLTrust,fltrust,10,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FLTrust,fltrust,12,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FLTrust,fltrust,13,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,FLTrust,fltrust,14,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,QCS-FL,qcs_rev_b,10,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,QCS-FL,qcs_rev_b,11,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,QCS-FL,qcs_rev_b,12,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,QCS-FL,qcs_rev_b,13,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"1 client, 80% noise",organamnist,replication,QCS-FL,qcs_rev_b,14,20,100,9,2.11.0+cu130,3,1.0,0.1,0.01,0.8
+"2 clients, 50% noise",pathmnist,main,FedAvg,fedavg,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg,fedavg,6,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg,fedavg,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg,fedavg,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg,fedavg,9,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"2 clients, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,18,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"2 clients, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"2 clients, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"2 clients, 50% noise",pathmnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.001,0.5
+"2 clients, 50% noise",pathmnist,main,FedNova,fednova,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedNova,fednova,6,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedNova,fednova,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedNova,fednova,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedNova,fednova,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,SCAFFOLD,scaffold,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,SCAFFOLD,scaffold,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,SCAFFOLD,scaffold,7,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,SCAFFOLD,scaffold,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,SCAFFOLD,scaffold,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,5,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,6,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,7,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,8,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FedAvg + server FT,fedavg_ft,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FLTrust,fltrust,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FLTrust,fltrust,6,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FLTrust,fltrust,7,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FLTrust,fltrust,8,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,FLTrust,fltrust,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,6,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Trimmed mean,trimmed_mean,9,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,6,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,7,20,100,18,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,8,20,100,14,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,Random selection,qcs_fl__random_select,9,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,5,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,6,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,7,20,100,17,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,8,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,main,QCS-FL,qcs_rev_b,9,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FedAvg,fedavg,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FedAvg,fedavg,11,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FedAvg,fedavg,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FedAvg,fedavg,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FedAvg,fedavg,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FLTrust,fltrust,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FLTrust,fltrust,12,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FLTrust,fltrust,13,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,FLTrust,fltrust,14,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,10,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,11,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,12,20,100,20,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,13,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",pathmnist,replication,QCS-FL,qcs_rev_b,14,20,100,19,2.11.0+cu130,1,0.5,0.0,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg,fedavg,5,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg,fedavg,6,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg,fedavg,7,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg,fedavg,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg,fedavg,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,18,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,19,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",bloodmnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,19,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",bloodmnist,main,FedNova,fednova,5,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedNova,fednova,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedNova,fednova,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedNova,fednova,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedNova,fednova,9,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,5,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,6,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,8,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,SCAFFOLD,scaffold,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,8,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FedAvg + server FT,fedavg_ft,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FLTrust,fltrust,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FLTrust,fltrust,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FLTrust,fltrust,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FLTrust,fltrust,8,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,FLTrust,fltrust,9,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,6,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,7,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,8,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Trimmed mean,trimmed_mean,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,5,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,6,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,7,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,Random selection,qcs_fl__random_select,9,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,5,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,6,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,main,QCS-FL,qcs_rev_b,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FedAvg,fedavg,10,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FedAvg,fedavg,11,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FedAvg,fedavg,12,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FedAvg,fedavg,13,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FedAvg,fedavg,14,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FLTrust,fltrust,10,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FLTrust,fltrust,11,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FLTrust,fltrust,12,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FLTrust,fltrust,13,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,FLTrust,fltrust,14,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,10,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,11,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,12,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,13,20,100,17,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",bloodmnist,replication,QCS-FL,qcs_rev_b,14,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg,fedavg,5,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg,fedavg,6,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg,fedavg,7,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg,fedavg,8,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg,fedavg,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,5,20,100,15,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,6,20,100,14,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",organamnist,main,FedProx (tuned),fedprox_mu0.001,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.001,0.5
+"2 clients, 50% noise",organamnist,main,FedNova,fednova,5,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedNova,fednova,6,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedNova,fednova,7,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedNova,fednova,8,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedNova,fednova,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,SCAFFOLD,scaffold,5,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,SCAFFOLD,scaffold,6,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,SCAFFOLD,scaffold,7,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,SCAFFOLD,scaffold,8,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,SCAFFOLD,scaffold,9,20,100,9,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,5,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,6,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,7,20,100,10,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,8,20,100,12,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FedAvg + server FT,fedavg_ft,9,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FLTrust,fltrust,5,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FLTrust,fltrust,6,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FLTrust,fltrust,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FLTrust,fltrust,8,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,FLTrust,fltrust,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,5,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,6,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,7,20,100,16,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,8,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Trimmed mean,trimmed_mean,9,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,5,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,7,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,8,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,Random selection,qcs_fl__random_select,9,20,100,18,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,5,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,6,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,7,20,100,20,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,8,20,100,9,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,main,QCS-FL,qcs_rev_b,9,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FedAvg,fedavg,10,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FedAvg,fedavg,11,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FedAvg,fedavg,12,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FedAvg,fedavg,13,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FedAvg,fedavg,14,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FLTrust,fltrust,10,20,100,14,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FLTrust,fltrust,11,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FLTrust,fltrust,12,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FLTrust,fltrust,13,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,FLTrust,fltrust,14,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,10,20,100,19,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,11,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,12,20,100,13,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,13,20,100,15,2.11.0+cu130,3,1.0,0.1,0.01,0.5
+"2 clients, 50% noise",organamnist,replication,QCS-FL,qcs_rev_b,14,20,100,11,2.11.0+cu130,3,1.0,0.1,0.01,0.5

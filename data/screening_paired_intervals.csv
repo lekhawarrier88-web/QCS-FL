@@ -1,0 +1,13 @@
+scenario,comparator,metric,n,mean_pp,low_pp,high_pp,lower,equal,higher
+Random silo,fltrust_adapted,corrupt_norm_share,5,-1.0334768377120738,-2.7250357454942185,0.6580820700700711,4,0,1
+Random silo,fltrust_adapted,corrupt_admission,5,-14.0,-27.459317011689503,-0.5406829883104969,4,1,0
+Random silo,fltrust_adapted,clean_rejection,5,-1.75,-3.832333828898345,0.33233382889834484,3,2,0
+Random silo,validation_topk,corrupt_norm_share,5,-0.9502765455972378,-2.141089004476324,0.24053591328184865,4,1,0
+Random silo,validation_topk,corrupt_admission,5,-2.0,-5.400436903291277,1.4004369032912778,2,3,0
+Random silo,validation_topk,clean_rejection,5,-0.5,-1.3501092258228193,0.35010922582281945,2,3,0
+Largest silo,fltrust_adapted,corrupt_norm_share,6,-0.6074024485136467,-1.9947695328548898,0.7799646358275965,4,0,2
+Largest silo,fltrust_adapted,corrupt_admission,6,-11.666666666666666,-23.001867103056,-0.33146623027733035,5,0,1
+Largest silo,fltrust_adapted,clean_rejection,6,-3.75,-7.06860687982758,-0.4313931201724204,5,1,0
+Largest silo,validation_topk,corrupt_norm_share,6,-3.0550718969330677,-9.234849039447154,3.1247052455810187,3,3,0
+Largest silo,validation_topk,corrupt_admission,6,-4.166666666666667,-17.612827425099013,9.279494091765681,1,4,1
+Largest silo,validation_topk,clean_rejection,6,-1.0416666666666667,-4.403206856274753,2.3198735229414202,1,4,1

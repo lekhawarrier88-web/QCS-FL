@@ -1,0 +1,51 @@
+QCS-FL recovered primary evidence audit — 21 December 2026
+
+Recovery: archive integrity passed; 6,219 recovered files plus manifest.
+1,247 historical run summaries (1,232 current result-folder records and
+15 archived divergent scaffold records) and all 40 original matched runs.
+No new training was performed.
+
+Historical checks:
+- 540 main runs and 180 replication runs; all 720 record sets include 20
+  rounds and 100 client-round rows each. Partition summary sizes, label
+  histograms, noise-site identity and flipped-label counts agree across
+  comparable methods. Historical partitions do not record exact image IDs.
+- Reconstructed validation checkpoint using the logged 1e-4 improvement
+  criterion, checked selected round and logged test accuracy against summary.
+- All 108 manuscript means and SDs agree to reported precision.
+- Recomputed 10,000 dataset-stratified bootstrap samples per pair, fixed RNG
+  seed 20261221, two-sided Wilcoxon and Holm correction (9 main, 2 replication).
+  Main severe QCS-FL vs FedAvg +1.580994 points, CI [0.637998,2.473166],
+  Holm p=0.026855, 14/15 wins. Replication +1.624979,
+  CI [0.888651,2.379001], Holm p=0.001221, 14/15 wins.
+  Main vs random four-of-five +1.450451 points, CI [0.790313,2.101655],
+  Holm p=0.026855, 14/15 wins.
+- Recomputed 11 candidate development means, 18 FedProx tuning cells,
+  diagnostic AUROC, nine validation subset rows and adaptive paired means.
+- Original matched audit: 40/40 raw summaries agree with previous
+  console-derived values and all_runs.csv. 800 round and 4,000 client rows.
+  Matched partition records, maximum monitor accuracy selected rounds,
+  round-derived corrupted admission / rejection / mixing and relative
+  magnitude shares verified. Zero discrepancies at numerical tolerance.
+- Random-silo absolute magnitude means QCS-FL 0.001781, adapted FLTrust
+  0.273388, utility-only Top-K 0.067326. Relative reductions 99.35% and
+  97.35%; unadjusted paired intervals [-0.4194,-0.1238] and
+  [-0.1978,0.0667]. Both are exploratory and scale-sensitive.
+- Previously completed largest-silo audit retained; original predictive
+  superiority criterion remains unmet.
+
+Limitations and required author confirmation:
+Historical main mixed PyTorch 2.11.0+cu128/+cu130 (161/559 total across
+720 main/replication runs; replication +cu130 only), and clean FedProx
+validation-tuning seeds overlap clean evaluation seeds. Exact old runner
+versions, image-level partition IDs, model checkpoints, individual test
+predictions and data file hashes unavailable. Recovered runner source
+matches the prior extracted file byte-for-byte, not every historical version.
+Confirm no historical intermediate test values informed design selection.
+The modern ClipFL/FedVal comparison remains unperformed. The recovered
+evidence does not establish universal predictive superiority or equivalence.
+Public repository and author approval remain outstanding.
+
+Updated manuscript: regenerated paired historical table and figure, removed
+outdated raw-archive pending statements, added matched absolute-magnitude
+findings and disclosed the recovered protocol limitations.

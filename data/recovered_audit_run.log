@@ -1,0 +1,64 @@
+historical unique 1232 means/sds match 108 / 108 bad []
+            scenario       stage comparator      mean        lo        hi  wins        p   p_holm
+               Clean        main     FedAvg -0.492313 -0.936876 -0.104739     2 0.018066 0.162598
+               Clean        main    FLTrust -0.032646 -0.446789  0.341137     7 0.934082 1.000000
+               Clean replication     FedAvg -0.503654 -1.199354  0.100039     7 0.330261 0.458618
+               Clean replication    FLTrust -0.491228 -1.086064  0.126490     6 0.229309 0.458618
+ 1 client, 50% noise        main     FedAvg  0.816921  0.303270  1.320689    12 0.018398 0.147181
+ 1 client, 50% noise        main    FLTrust  0.039700 -0.718869  0.774746     7 0.803955 1.000000
+ 1 client, 50% noise replication     FedAvg  0.029543 -0.833573  0.853801     9 0.532047 1.000000
+ 1 client, 50% noise replication    FLTrust -0.071671 -0.843024  0.797690     6 0.678772 1.000000
+ 1 client, 80% noise        main     FedAvg  1.580994  0.637998  2.473166    14 0.003357 0.026855
+ 1 client, 80% noise        main    FLTrust -0.063370 -1.528120  0.927911     9 0.302795 0.415527
+ 1 client, 80% noise replication     FedAvg  1.624979  0.888651  2.379001    14 0.000610 0.001221
+ 1 client, 80% noise replication    FLTrust  0.564026 -0.411450  1.519687    10 0.389404 0.389404
+2 clients, 50% noise        main     FedAvg  0.025839 -0.776007  0.769687     9 0.599487 1.000000
+2 clients, 50% noise        main    FLTrust  0.021968 -1.094090  1.373330     5 0.460211 1.000000
+2 clients, 50% noise replication     FedAvg  0.193381 -0.467740  0.821652    11 0.168823 0.337646
+2 clients, 50% noise replication    FLTrust -0.202346 -0.818886  0.465231     7 0.638672 0.638672
+matched 40 complete, records 800 4000 errors []
+                 absolute      total  relative
+method                                        
+fedavg           1.587303   8.831765  0.203961
+fedavg_ft        1.663458   8.688413  0.229964
+fltrust_adapted  0.273388  11.447088  0.016682
+qcs_fl           0.001781   8.479490  0.006348
+validation_topk  0.067326   8.484372  0.015850
+zeno_adapted     0.426644   8.374391  0.039685
+historical log/partition checks 720 errors 0 first 12 [] versions Counter({'2.11.0+cu130': 559, '2.11.0+cu128': 161})
+                                    gain  utility  entropy    qci  reward  adjusted  weight
+tag                   dataset                                                              
+qcs_fl                bloodmnist   0.690    0.699      0.0  0.651   0.704     0.658   0.499
+                      organamnist  0.757    0.774      0.0  0.728   0.711     0.688   0.646
+                      pathmnist    0.789    0.784      0.0  0.746   0.724     0.696   0.535
+qcs_fl__random_select bloodmnist   0.500    0.500      0.0  0.000   0.000     0.031   0.528
+                      organamnist  0.500    0.500      0.0  0.000   0.000     0.031   0.658
+                      pathmnist    0.500    0.500      0.0  0.000   0.000     0.040   0.483
+qcs_rev_b             bloodmnist   0.664    0.685      0.0  0.695   0.695     0.695   0.645
+                      organamnist  0.686    0.698      0.0  0.720   0.720     0.720   0.728
+                      pathmnist    0.785    0.780      0.0  0.807   0.807     0.807   0.795
+qcs_rev_b_val1        bloodmnist   0.635    0.688      0.0  0.682   0.682     0.682   0.668
+                      organamnist  0.634    0.685      0.0  0.673   0.673     0.673   0.675
+                      pathmnist    0.784    0.780      0.0  0.800   0.800     0.800   0.782
+qcs_rev_b_val10       bloodmnist   0.655    0.675      0.0  0.712   0.712     0.712   0.658
+                      organamnist  0.670    0.690      0.0  0.712   0.712     0.712   0.730
+                      pathmnist    0.765    0.760      0.0  0.780   0.780     0.780   0.770
+development variant means matched 11
+FedProx tuning means matched 18
+    dataset             tag  n_images  accuracy_mean  accuracy_sd  gain_auroc
+  pathmnist       qcs_rev_b     10004       0.807159     0.027723     0.78500
+  pathmnist qcs_rev_b_val10      1000       0.811699     0.024203     0.76500
+  pathmnist  qcs_rev_b_val1       100       0.812730     0.026654     0.78375
+ bloodmnist       qcs_rev_b      1712       0.927039     0.010559     0.66375
+ bloodmnist qcs_rev_b_val10       171       0.926863     0.008965     0.65500
+ bloodmnist  qcs_rev_b_val1        17       0.918971     0.013096     0.63500
+organamnist       qcs_rev_b      6491       0.905096     0.007730     0.68625
+organamnist qcs_rev_b_val10       649       0.906975     0.007004     0.67000
+organamnist  qcs_rev_b_val1        65       0.902014     0.006180     0.63375
+adaptive differences scenario
+1 client, 50% noise    -0.223510
+1 client, 80% noise    -0.229929
+2 clients, 50% noise   -0.428748
+Clean                   0.311372
+Name: diff, dtype: float64
+PASS: all primary raw-record consistency checks completed

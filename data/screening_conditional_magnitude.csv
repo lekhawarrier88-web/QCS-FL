@@ -1,0 +1,7 @@
+scenario,method,admitted,rounds,conditional_magnitude_pp,mean_magnitude_pp
+Random silo,qcs_fl,4,100,15.8688513991575,0.6347540559663
+Random silo,fltrust_adapted,18,100,9.2679494093243,1.6682308936783736
+Random silo,validation_topk,6,100,26.41717669272563,1.585030601563538
+Largest silo,qcs_fl,8,120,23.68776465061015,1.5791843100406766
+Largest silo,fltrust_adapted,22,120,11.926836864841764,2.1865867585543235
+Largest silo,validation_topk,13,120,42.77774960283456,4.634256206973744

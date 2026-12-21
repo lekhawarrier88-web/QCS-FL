@@ -1,0 +1,38 @@
+# Recovery only: no training, no changes to files on Drive.
+from google.colab import drive, files
+from pathlib import Path
+from zipfile import ZipFile, ZIP_DEFLATED
+import os
+
+drive.mount("/content/drive")
+base = Path("/content/drive/MyDrive")
+folders = ["QCS_FL_OptionB", "QCS_FL_FINAL_MATCHED_20261218"]
+allowed = {".csv", ".json", ".py", ".txt", ".log", ".md", ".tex", ".ipynb"}
+skip = {"data", "datasets", "checkpoints", "weights", "__pycache__", ".git", "technical_smoke", "smoke"}
+out = Path("/content/QCS_FL_Archive_Recovery.zip")
+count = 0
+report = []
+with ZipFile(out, "w", ZIP_DEFLATED, compresslevel=5) as z:
+    for folder in folders:
+        root = base / folder
+        if not root.is_dir():
+            report.append(f"MISSING: {folder}")
+            continue
+        n = summaries = 0
+        for parent, subdirs, names in os.walk(root):
+            subdirs[:] = [d for d in subdirs if d.lower() not in skip]
+            for name in names:
+                p = Path(parent) / name
+                if p.suffix.lower() in allowed or name == "QCS_FL_Final_Matched_Results.zip":
+                    z.write(p, p.relative_to(base).as_posix())
+                    n += 1
+                    summaries += int(name.lower() == "summary.json")
+        count += n
+        report.append(f"{folder}: {n} files, {summaries} per-run summary.json files")
+    z.writestr("RECOVERY_MANIFEST.txt", "\n".join(report))
+print("\n".join(report))
+if count:
+    print(f"Recovered {count} files. No experiments were run.")
+    files.download(str(out))
+else:
+    print("No expected records found. Please share this output instead of running new experiments.")

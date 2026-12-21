@@ -1,0 +1,37 @@
+{
+  "dataset": "bloodmnist",
+  "seeds": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "rounds": 20,
+  "local_epochs": 3,
+  "clients": 5,
+  "topk": 4,
+  "alpha": 1.0,
+  "score_root_n": 500,
+  "batch_size": 32,
+  "label_smoothing": 0.1,
+  "lr": 0.0005,
+  "min_lr": 1e-06,
+  "weight_decay": 0.0001,
+  "zeno_rho_delta": 0.0005,
+  "methods": [
+    "qcs_fl",
+    "fltrust_adapted",
+    "validation_topk"
+  ],
+  "corrupted_client_rule": "largest by pre-corruption sample count; ties lowest index",
+  "noise": [
+    0.8
+  ],
+  "test_once": "best checkpoint",
+  "protocol": "largest_silo_20261220_v1",
+  "analysis": "paired accuracy means, exact one-sided sign tests Holm corrected across 2 comparisons, secondary descriptive metrics; no noninferiority claim",
+  "torch": "2.14.1+cu130",
+  "medmnist": "3.0.2"
+}
