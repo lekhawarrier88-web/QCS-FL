@@ -1,4 +1,4 @@
-# QCS-FL browser-upload release — 21 December 2026
+# QCS-FL: quality-aware update screening for federated pattern classification
 
 This version preserves the source code, numerical outputs and documented
 limitations of the audited repository. Its individual run records are now
@@ -17,14 +17,13 @@ train a model. The original audit notes below describe the restored file
 tree. See `records/README.md` for the consolidated table schema and
 `GITHUB_UPLOAD_GUIDE.md` for browser upload instructions.
 
-# QCS-FL: recovered evidence and reproducibility staging (21 December 2026)
+## Research and reproducibility materials
 
-This package accompanies QCS_FL_PAA_Recovered.tex. It contains the original
+This repository accompanies the manuscript “Quality-aware update screening for federated pattern classification under heterogeneous label noise.” It contains the original
 historical and matched experiments, recovered primary records, the separate
 largest-silo study, and audit outputs. No new model training was performed.
-It is a private staging bundle, not a published repository. Do not release
-until both authors approve, check dataset/licence constraints and review
-the files for private information.
+The repository contains research code and derived experimental records, not
+the original medical images. See the manuscript and audit notes for scope and limitations.
 
 ## Reproduce numerical analyses (no GPU)
 From the extracted repository root:
@@ -38,7 +37,7 @@ python code/verify_screening_math.py
 python code/analyze_screening_sensitivity.py
 python code/verify_logged_weight_replay.py
 python code/analyze_absolute_magnitude.py
-python code/audit_manuscript_tables.py /path/to/QCS_FL_PAA_Recovered.tex
+python code/audit_manuscript_tables.py /path/to/manuscript.tex
 ```
 The new recovery audit uses the 540 main and 180 replication runs, all
 40 initial matched runs and the recorded development and diagnostic
@@ -76,8 +75,9 @@ comparisons verify sizes, class histograms, corrupted site identities and
 flip counts, not an image-by-image reconstruction. Model checkpoints and
 individual test predictions remain unavailable. Historical main experiments
 used PyTorch 2.11.0+cu128 and +cu130; replication used +cu130 only. Clean
-FedProx validation-tuning seeds overlap clean evaluation seeds. Confirm
-historical intermediate test logging did not influence design decisions.
+FedProx validation-tuning seeds overlap clean evaluation seeds. Historical intermediate test metrics were logged and did not enter the coded
+selection rule, but their possible influence on manual design decisions
+cannot be established from the available records.
 No direct empirical ClipFL/FedVal comparison is claimed. Absolute norm
 and relative share analyses are exploratory, and the largest-silo
 prespecified accuracy superiority criterion was not met. No general
@@ -85,7 +85,7 @@ superiority/equivalence claim is justified.
 
 Use the original MedMNIST official train/validation/test splits and public
 dataset instructions at https://medmnist.com/. Do not redistribute images.
-See GITHUB_UPLOAD_GUIDE.md for public repository preparation.
+See GITHUB_UPLOAD_GUIDE.md for repository upload instructions.
 
 ## Release verification (additional CPU-only checks)
 See CODE_AUDIT.md and README_Addendum.md. Run
